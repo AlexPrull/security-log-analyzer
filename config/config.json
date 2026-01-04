@@ -1,0 +1,19 @@
+{
+    "paths": {
+        "log_file": "logs/auth.log",
+        "metadata_output": "storage/metadata/incidents.json"
+    },
+
+    "alerts": {
+    "min_severity": "MEDIUM"
+    },
+
+    "risk": {
+        "base_risk": {
+        "success_after_failures": 5,
+        "user_brute_force": 5,
+        "ip_brute_force": 5,
+        "password_spray": 7
+        }
+    }
+}

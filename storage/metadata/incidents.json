@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-01-01T18:11:55.548168Z",
+  "incident_count": 2,
+  "incidents": [
+    {
+      "incident_id": "INC-0001",
+      "ip": "203.0.113.50",
+      "username": null,
+      "severity": "CRITICAL",
+      "risk_score": 18,
+      "first_seen": "2026-01-12 02:01:01",
+      "last_seen": "2026-01-12 02:01:23",
+      "window_minutes": 10,
+      "detections": [
+        "ip_brute_force",
+        "password_spray"
+      ]
+    },
+    {
+      "incident_id": "INC-0002",
+      "ip": null,
+      "username": "root",
+      "severity": "MEDIUM",
+      "risk_score": 6,
+      "first_seen": "2026-01-12 02:01:01",
+      "last_seen": "2026-01-12 02:01:23",
+      "window_minutes": 2,
+      "detections": [
+        "ip_brute_force"
+      ]
+    }
+  ]
+}
